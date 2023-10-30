@@ -79,22 +79,15 @@ The player has to drink alcohol with a chance to get a powerup to survive as his
 
 In this diagram, it explains how the functionality varies from the player to the enemy. The enemy in this case is the bottles being thrown, hence why I haven’t fully said that it has movement, rather a projectile. The reason why this is the enemy is because it deducts player life. Some bottles are better for the player, in this case the white bottle can provide health to the player but also adds drunkenness as well, this is required because the player will lose health over time and will need to heal up. The drunkenness feature will make the player’s character move on it’s own in different directions increasing the difficulty for the player.
 
-- October 17 2023
 
 Continued development and problem solving, Toby worked on correcting code mistakes with the character input while Isaac worked on understanding how to implement code to aid in future development. Oliver worked on implementing the background image he created earlier and began researching how to implement a timer mechanic as discussed in the initial concept, the flickering issue was also resolved within the code alongside more advanced movement that allowed for all arrow key directions.
 
-- October 21 2023
-
 The team worked on fixing the delayed timer issue. Izak and Toby were chief code fixer’s in this regard as both worked on various solutions to the problem. Together the team found the cause for the issue which was two instances for an event with a quit command, after this was merged the issue no longer persisted.
-
-- October 23 2023
 
 Izak worked on the main menu today for the game while Iana has implemented a colour blindness accessibility feature and worked on further assets. Toby has been attempting to create the Bottle class within the game to get the bottles to spawn on the side of the screen. Oliver continues to get a collision feature in the game in order to create the main gameplay loop of collecting power up bottles while avoiding damaging bottles.
 
-- October 24 2023
-
 Izak continued on menu development as well as adding sound files to Github to work on sound production. Iana continued to work on the colourblindness code for accessibility functionality. Toby and Oliver worked on collision code attempting to create functionality in order for the game to work correctly. The team is getting closer to the end of goal of a finished product and continues to communicate well and effectively outside of scheduled class time.
 
-- October 26 2023
+Team members continue to work on assets and code they have been self-assigned. Izak has continued working on, and largely completed his menu and music functionality. Iana has assisted Oliver and Toby with hit box code, with Toby making a breakthrough with drawing hit boxes on screen using Pygames rect code. Oliver also adjusted and uploaded new sprite images to create the illusion of the character walking when keys are pressed.
 
-Team members continue to work on assets and code they have been self-assigned. Izak has continued working on, and largely completed his menu and music functionality. Iana has assisted Oliver and Toby with hit box code, with Toby making a breakthrough with drawing hit boxes on screen using Pygames rect code. Oliver also adjusted and uploaded new sprite images to create the illusion of the character walking when keys are pressed. 
+The last days before the presentation week the team worked on getting a final collision code working as well as adding last minute gameplay elements. The final task will be to tidy the code base by removing old elements and making sure it's readable and functional.

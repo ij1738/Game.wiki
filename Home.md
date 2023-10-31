@@ -79,7 +79,7 @@ The player has to drink alcohol with a chance to get a powerup to survive as his
 
 In this diagram, it explains how the functionality varies from the player to the enemy. The enemy in this case is the bottles being thrown, hence why I haven’t fully said that it has movement, but rather a projectile. The reason why this is the enemy is because it deducts player life. Some bottles are better for the player, in this case, the white bottle can provide health to the player but also adds drunkenness, this is required because the player will lose health over time and will need to heal up. The drunkenness feature will make the player’s character move on its own in different directions increasing the difficulty for the player.
 
-<img width="677" alt="Screenshot 2023-10-31 at 01 10 07" src="https://github.com/Avodey/Game/assets/130594121/59ffb001-f07b-48ab-9154-e4cbf3bf471f">
+<img width="641" alt="Screenshot 2023-10-31 at 01 14 32" src="https://github.com/Avodey/Game/assets/130594121/26d70687-a8bf-40bd-88d4-e12c78c25d10">
 
 In this diagram, we show how each Python file within the project interacts and navigates with one another. The game starts off in the MainMenu.py which can navigate into the settings tab which then can access the ColourBlind.py file to apply colourblind settings. The other route is when the start button is pressed which is taken into the Cutscene.py where the cutscene plays out, after this cutscene is complete, it loads into the Main.py where the main game is based. This is where all the other Python files such as Player.py and Bottle.py etc. are all imported so that different aspects such as the player and bottle functionality can be used from separate files for optimization and cleanliness/readability of the code.
 
